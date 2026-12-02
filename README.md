@@ -1,6 +1,6 @@
 # Distracted Driving Detection
 
-This repo holds some of my precursory experiments conducted for classifying distracted driving before switching to a non-class-based approach. 
+This repo holds some of my [precursory experiments](custom_notebooks/) conducted for classifying distracted driving before switching to a non-class-based approach. 
 Detection of driver distraction using feature extraction + self-attention achieves 84% accuracy on held-out subjects on the 100-Driver dataset. 
 
 ## Overview
