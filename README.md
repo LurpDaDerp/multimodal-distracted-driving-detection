@@ -1,10 +1,11 @@
 # Distracted Driving Detection
 
-Detection of driver distraction using multimodal computer vision with feature extraction and deep learning. (85% acc on subjects outside of training)
+This repo holds some of my precursory experiments conducted for classifying distracted driving before switching to a non-class-based approach. 
+Detection of driver distraction using feature extraction + self-attention achieves 84% accuracy on held-out subjects on the 100-Driver dataset. 
 
 ## Overview
 
-This project detects distracted driving behaviors by analyzing driver face, hand, and body pose. A transformer-based architecture combines spatial landmarks from MediaPipe with CNN visual features to classify driver attention states.
+This project detects distracted driving behaviors by analyzing driver face, hand, and body pose. A transformer-based architecture combines body landmarks from MediaPipe with CNN visual features to classify driver distraction.
 
 ## Architecture
 
